@@ -70,8 +70,11 @@ Para aprofundar a compreensão sobre o comércio exterior dos municípios paulis
 | US07 | Como gestor de projeto, quero uma capa inicial com botões de navegação e identidade visual, para padronizar a apresentação do projeto. | Média | 2 | 02 |
 | US08 | Como gestor de projeto, quero novos filtros globais no topo do painel, para permitir análises mais dinâmicas por cidade, fiscal e serviço. | Alta | 3 | 02 |
 | US09 | Como gestor de projeto, quero visualizações sobre frequência de motoristas, histórico temporal e locais recorrentes, para identificar padrões operacionais. | Alta | 4 | 02 |
-| US10 | Como gestor de projetos, quero simular diferentes cenários de alocação de equipes e fiscalizações, para apoiar a tomada de decisão estratégica. | Média | 8 | 03 |
-| US11 | Como gestor de projetos, quero exportar relatórios técnicos dos cenários analisados, para documentar e comprovar os ganhos de eficiência. | Baixa | 5 | 03 |
+| US10 | Como gestor de projeto, quero corrigir e inserir dados de geolocalização (latitude e longitude) na base de endereços via Python, para garantir que os locais fiscalizados apareçam corretamente no mapa. | Alta | 05 | 03 |
+| US11 | Como gestor de projeto, quero padronizar dados, organizar datas, separar endereços e remover duplicatas no Google Colab, para entregar uma base consistente para a etapa final do BI. | Alta | 06 | 03 |
+| US12 | Como gestor de projeto, quero utilizar os filtros geográficos e operacionais no mapa do Power BI, para visualizar a demanda por região e apoiar o planejamento de rotas. | Alta | 07 | 03 |
+| US13 | Como gestor de projeto, quero consolidar a documentação do Scrum, equipe, entregas, backlog e registro das sprints no GitHub, para registrar a evolução até a Sprint 3 e a feira de soluções. | Média | 08 | 03 |
+
 
 
 # Registro das Sprints
